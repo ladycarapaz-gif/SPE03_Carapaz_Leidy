@@ -39,9 +39,9 @@ tiempo si adelante de ellos existe un proceso largo.
 
 ## 3. Compilación y ejecución 
 
-Para compilar se uso el siguiente comando: gcc -Wall -Wextra fcfs.c -o fcfs
-Para ejecutar el programa: ./fcfs
-La compilación en linux se realizó correctamente.
+- Para compilar se uso el siguiente comando:'gcc -Wall -Wextra fcfs.c -o fcfs'
+- Para ejecutar el programa: './fcfs'
+- La compilación en linux se realizó correctamente.
 
 ## 4. Métricas utilizadas
 
@@ -55,9 +55,9 @@ La compilación en linux se realizó correctamente.
 
 ## 5. Pruebas realizadas 
 
-# 5.1 Ejemplo modelo
+### 5.1 Ejemplo modelo
 
-Para esta prueba se uso el ejemplo modelo implementado en el documento SPE02.
+Para esta prueba se uso el ejemplo modelo implementado en la guía SPE02.
 
 Diagrama de Gantt obtenido: P1[0-7] P2[7-11] P3[11-12] P4[12-16]
 
@@ -74,7 +74,7 @@ Promedios obtenidos:
 
 En este caso se puede observar que los procesos se ejecutan en el orden de llegada. El resultado coincide con el ejemplo modelo. 
 
-# 5.2 Ejemplo Propio 
+### 5.2 Ejemplo Propio 
 
 Para esta prueba se uso un ejemplo propio en el cual se implemento un intervalo inicial de CPU osciosa. 
 
@@ -94,7 +94,7 @@ Promedios obtenidos:
 En este caso la CPU permanece ociosa desde el tiempo 0 al tiempo 4, ya que ningun proceso ha llegado todavía. También se observa que los procesos 
 cortos deben esperar a que finaicen los anteriores. 
 
-# 5.3 Ejemplo comparativo común 
+### 5.3 Ejemplo comparativo común 
 
 En esta prueba se aplicó el algoritmo FCFS al conjunto comparativo común solicitado en la guía, con el proposito de comparar su comportamiento frente a otros 
 algoritmos.
