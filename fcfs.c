@@ -1,3 +1,6 @@
+/*
+* Algoritmo FCFS - Sistemas Operativos
+*/
 #include <stdio.h>
 
 int main(void) {
